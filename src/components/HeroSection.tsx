@@ -33,7 +33,7 @@ const HeroSection = () => {
 
         {/* Name */}
         <h1 className="font-display text-4xl md:text-6xl font-bold text-foreground mb-4">
-          Sandip Sarvaiya (Gamo)
+          Sandip Sarvaiya
         </h1>
 
         {/* Tagline */}
