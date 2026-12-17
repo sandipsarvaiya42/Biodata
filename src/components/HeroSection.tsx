@@ -1,4 +1,4 @@
-import profilePhoto from "@/assets/IMG_2665.jpeg";
+import profilePhoto from "@/assets/profile-photo.jpeg";
 
 const HeroSection = () => {
   return (
